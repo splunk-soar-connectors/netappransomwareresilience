@@ -56,13 +56,9 @@ def job_status_handler(
         logger.debug(f"job_status_handler: Job status response: {response}")
 
         soar.set_summary(response)
-        soar.set_message(
-            f"Job '{params.job_id}' status retrieved successfully: {response.status}"
-        )
+        soar.set_message(f"Job '{params.job_id}' status retrieved successfully: {response.status}")
 
-        logger.info(
-            f"job_status_handler: Job {params.job_id} status: {response.status}"
-        )
+        logger.info(f"job_status_handler: Job {params.job_id} status: {response.status}")
 
         return response
 

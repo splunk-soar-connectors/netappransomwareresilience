@@ -25,9 +25,7 @@ from models.job_status.JobStatusOutput import JobStatusOutput
 logger = getLogger()
 
 
-def get_job_status_api(
-    params: JobStatusParams, asset: Asset, token: str
-) -> JobStatusOutput:
+def get_job_status_api(params: JobStatusParams, asset: Asset, token: str) -> JobStatusOutput:
     """
     Get the status of a job by calling the job status API.
 
@@ -76,17 +74,13 @@ def get_job_status_api(
 
             # Parse response
             response_data = response.json()
-            logger.info(
-                f"get_job_status: API call successful. Status: {response.status_code}"
-            )
+            logger.info(f"get_job_status: API call successful. Status: {response.status_code}")
             logger.debug(f"get_job_status: Response data: {response_data}")
 
             # Convert to Pydantic model
             job_status_response = JobStatusOutput(**response_data)
 
-            logger.info(
-                f"get_job_status: Job {params.job_id} status: {job_status_response}"
-            )
+            logger.info(f"get_job_status: Job {params.job_id} status: {job_status_response}")
 
             return job_status_response
 

@@ -74,9 +74,7 @@ def enrich_storage_api(
 
             # Parse response
             response_data = response.json()
-            logger.info(
-                f"enrich_storage_api: API call successful. Status: {response.status_code}"
-            )
+            logger.info(f"enrich_storage_api: API call successful. Status: {response.status_code}")
             logger.debug(f"enrich_storage_api: Response data: {response_data}")
 
             # Create EnrichStorageOutput from response

@@ -42,9 +42,7 @@ def block_user_handler(
     Returns:
         Block user output with status message
     """
-    logger.debug(
-        f"block_user_handler: User ID: {params.user_id}, IPs: {params.user_ips}"
-    )
+    logger.debug(f"block_user_handler: User ID: {params.user_id}, IPs: {params.user_ips}")
 
     try:
         # Get OAuth token
@@ -56,9 +54,7 @@ def block_user_handler(
         output = block_user_api(params, asset, token)
 
         soar.set_summary(output)
-        soar.set_message(
-            f"User '{params.user_id or params.user_ips}' blocked successfully"
-        )
+        soar.set_message(f"User '{params.user_id or params.user_ips}' blocked successfully")
 
         logger.info(
             f"block_user_handler: Block user completed for {params.user_id or params.user_ips}"

@@ -32,7 +32,5 @@ def render_enrich_ip_jobs_handler(output: EnrichIpOutput) -> dict:
     Returns:
         dict: Dictionary representation of the output for template rendering
     """
-    logger.info(
-        f"render_enrich_ip_jobs_handler: Processing output with {len(output.jobs)} jobs"
-    )
+    logger.info(f"render_enrich_ip_jobs_handler: Processing output with {len(output.jobs)} jobs")
     return output.model_dump()

@@ -25,9 +25,7 @@ from utils.url_builder import build_rr_saas_url
 logger = getLogger()
 
 
-def volume_online_api(
-    params: VolumeOnlineParams, asset: Asset, token: str
-) -> VolumeOnlineOutput:
+def volume_online_api(params: VolumeOnlineParams, asset: Asset, token: str) -> VolumeOnlineOutput:
     """
     Call the volume online API to take a volume online.
 
@@ -74,9 +72,7 @@ def volume_online_api(
 
             # Parse response
             response_data = response.json()
-            logger.info(
-                f"volume_online_api: API call successful. Status: {response.status_code}"
-            )
+            logger.info(f"volume_online_api: API call successful. Status: {response.status_code}")
             logger.debug(f"volume_online_api: Response data: {response_data}")
 
             logger.info(

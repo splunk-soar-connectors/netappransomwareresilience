@@ -35,9 +35,7 @@ def test_connectivity_handler(asset: Asset) -> None:
     Raises:
         ActionFailure: If connectivity test fails
     """
-    logger.info(
-        "test_connectivity_handler: Testing connectivity with OAuth authentication"
-    )
+    logger.info("test_connectivity_handler: Testing connectivity with OAuth authentication")
 
     try:
         # Get OAuth token using auth service

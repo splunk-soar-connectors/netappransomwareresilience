@@ -44,9 +44,7 @@ def volume_offline_api(
 
     Example:
         >>> token = get_oauth_token(asset)
-        >>> params = VolumeOfflineParams(
-        ...     volume_id="vol-123", we_id="we-456", we_type="aws"
-        ... )
+        >>> params = VolumeOfflineParams(volume_id="vol-123", we_id="we-456", we_type="aws")
         >>> response = volume_offline_api(params, asset, token)
         >>> print(response)
     """
@@ -74,9 +72,7 @@ def volume_offline_api(
 
             # Parse response
             response_data = response.json()
-            logger.info(
-                f"volume_offline_api: API call successful. Status: {response.status_code}"
-            )
+            logger.info(f"volume_offline_api: API call successful. Status: {response.status_code}")
             logger.debug(f"volume_offline_api: Response data: {response_data}")
 
             logger.info(

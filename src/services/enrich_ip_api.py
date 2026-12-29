@@ -70,17 +70,13 @@ def enrich_ip_api(params: EnrichIpParams, asset: Asset, token: str) -> EnrichIpO
 
             # Parse response
             response_data = response.json()
-            logger.info(
-                f"enrich_ip_api: API call successful. Status: {response.status_code}"
-            )
+            logger.info(f"enrich_ip_api: API call successful. Status: {response.status_code}")
             logger.debug(f"enrich_ip_api: Response data: {response_data}")
 
             # Create EnrichIpOutput from response
             output = EnrichIpOutput(jobs=response_data)
 
-            logger.info(
-                f"enrich_ip_api: IP enrichment completed for {params.ip_address}"
-            )
+            logger.info(f"enrich_ip_api: IP enrichment completed for {params.ip_address}")
 
             return output
 

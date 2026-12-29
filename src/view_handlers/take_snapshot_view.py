@@ -32,7 +32,5 @@ def render_take_snapshot_handler(output: TakeSnapshotOutput) -> dict:
     Returns:
         dict: Dictionary representation of the output for template rendering
     """
-    logger.info(
-        f"render_take_snapshot_handler: Processing snapshot job {output.job_id}"
-    )
+    logger.info(f"render_take_snapshot_handler: Processing snapshot job {output.job_id}")
     return output.model_dump()

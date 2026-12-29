@@ -25,9 +25,7 @@ from utils.url_builder import build_rr_saas_url
 logger = getLogger()
 
 
-def unblock_user_api(
-    params: UnblockUserParams, asset: Asset, token: str
-) -> UnblockUserOutput:
+def unblock_user_api(params: UnblockUserParams, asset: Asset, token: str) -> UnblockUserOutput:
     """
     Call the unblock user API to unblock a user.
 
@@ -55,9 +53,7 @@ def unblock_user_api(
 
     # Convert comma-separated user_ips string to list for API
     if request_payload.get("user_ips"):
-        request_payload["user_ips"] = [
-            ip.strip() for ip in request_payload["user_ips"].split(",")
-        ]
+        request_payload["user_ips"] = [ip.strip() for ip in request_payload["user_ips"].split(",")]
 
     # Build full URL
     url = f"{build_rr_saas_url(asset)}{ENDPOINT_UNBLOCK_USER}"
@@ -76,9 +72,7 @@ def unblock_user_api(
             # Check if request was successful
             response.raise_for_status()
 
-            logger.info(
-                f"unblock_user_api: API call successful. Status: {response.status_code}"
-            )
+            logger.info(f"unblock_user_api: API call successful. Status: {response.status_code}")
 
             # Create UnblockUserOutput - API returns empty response
             output = UnblockUserOutput(message="User unblocked successfully")

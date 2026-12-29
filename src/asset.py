@@ -26,12 +26,6 @@ class Asset(BaseAsset):
         account_id: Account ID for the RR SaaS account
     """
 
-    client_id: str = AssetField(
-        sensitive=True, description="Client ID for authentication"
-    )
-    client_secret: str = AssetField(
-        sensitive=True, description="Client Secret for authentication"
-    )
-    account_id: str = AssetField(
-        sensitive=False, description="NetApp Console Account ID"
-    )
+    client_id: str = AssetField(sensitive=True, description="Client ID for authentication")
+    client_secret: str = AssetField(sensitive=True, description="Client Secret for authentication")
+    account_id: str = AssetField(sensitive=False, description="NetApp Console Account ID")

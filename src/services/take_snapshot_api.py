@@ -25,9 +25,7 @@ from utils.url_builder import build_rr_saas_url
 logger = getLogger()
 
 
-def take_snapshot_api(
-    params: TakeSnapshotParams, asset: Asset, token: str
-) -> TakeSnapshotOutput:
+def take_snapshot_api(params: TakeSnapshotParams, asset: Asset, token: str) -> TakeSnapshotOutput:
     """
     Call the take snapshot API to create a snapshot of a volume.
 
@@ -44,9 +42,7 @@ def take_snapshot_api(
 
     Example:
         >>> token = get_oauth_token(asset)
-        >>> params = TakeSnapshotParams(
-        ...     volume_id="vol-123", we_id="we-456", we_type="aws"
-        ... )
+        >>> params = TakeSnapshotParams(volume_id="vol-123", we_id="we-456", we_type="aws")
         >>> response = take_snapshot_api(params, asset, token)
         >>> print(response)
     """
@@ -74,9 +70,7 @@ def take_snapshot_api(
 
             # Parse response
             response_data = response.json()
-            logger.info(
-                f"take_snapshot_api: API call successful. Status: {response.status_code}"
-            )
+            logger.info(f"take_snapshot_api: API call successful. Status: {response.status_code}")
             logger.debug(f"take_snapshot_api: Response data: {response_data}")
 
             logger.info(

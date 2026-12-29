@@ -25,9 +25,7 @@ from utils.url_builder import build_rr_saas_url
 logger = getLogger()
 
 
-def block_user_api(
-    params: BlockUserParams, asset: Asset, token: str
-) -> BlockUserOutput:
+def block_user_api(params: BlockUserParams, asset: Asset, token: str) -> BlockUserOutput:
     """
     Call the block user API to block a user.
 
@@ -55,9 +53,7 @@ def block_user_api(
 
     # Convert comma-separated user_ips string to list for API
     if request_payload.get("user_ips"):
-        request_payload["user_ips"] = [
-            ip.strip() for ip in request_payload["user_ips"].split(",")
-        ]
+        request_payload["user_ips"] = [ip.strip() for ip in request_payload["user_ips"].split(",")]
 
     # Build full URL
     url = f"{build_rr_saas_url(asset)}{ENDPOINT_BLOCK_USER}"
@@ -76,9 +72,7 @@ def block_user_api(
             # Check if request was successful
             response.raise_for_status()
 
-            logger.info(
-                f"block_user_api: API call successful. Status: {response.status_code}"
-            )
+            logger.info(f"block_user_api: API call successful. Status: {response.status_code}")
 
             # Create BlockUserOutput - API returns empty response
             output = BlockUserOutput(message="User blocked successfully")

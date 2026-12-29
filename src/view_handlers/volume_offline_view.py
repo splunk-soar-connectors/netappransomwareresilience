@@ -32,7 +32,5 @@ def render_volume_offline_handler(output: VolumeOfflineOutput) -> dict:
     Returns:
         dict: Dictionary representation of the output for template rendering
     """
-    logger.info(
-        f"render_volume_offline_handler: Processing offline job {output.job_id}"
-    )
+    logger.info(f"render_volume_offline_handler: Processing offline job {output.job_id}")
     return output.model_dump()

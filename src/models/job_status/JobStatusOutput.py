@@ -34,7 +34,5 @@ class JobStatusOutput(ActionOutput):
     job_id: str
     source: str | None = None
     status: str
-    records: list[
-        JobRecord
-    ]  # Use list[dict] instead of list[JobRecord] to avoid nesting issues
+    records: list[JobRecord]  # Use list[dict] instead of list[JobRecord] to avoid nesting issues
     message: str | None = None

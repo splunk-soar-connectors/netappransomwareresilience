@@ -42,9 +42,7 @@ def unblock_user_handler(
     Returns:
         Unblock user output with status message
     """
-    logger.debug(
-        f"unblock_user_handler: User ID: {params.user_id}, IPs: {params.user_ips}"
-    )
+    logger.debug(f"unblock_user_handler: User ID: {params.user_id}, IPs: {params.user_ips}")
 
     try:
         # Get OAuth token
@@ -56,9 +54,7 @@ def unblock_user_handler(
         output = unblock_user_api(params, asset, token)
 
         soar.set_summary(output)
-        soar.set_message(
-            f"User '{params.user_id or params.user_ips}' unblocked successfully"
-        )
+        soar.set_message(f"User '{params.user_id or params.user_ips}' unblocked successfully")
 
         logger.info(
             f"unblock_user_handler: Unblock user completed for {params.user_id or params.user_ips}"

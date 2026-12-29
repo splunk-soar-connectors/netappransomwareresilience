@@ -16,10 +16,10 @@
 import httpx
 from soar_sdk.logging import getLogger
 
-from models.enrich_storage.EnrichStorageParams import EnrichStorageParams
-from models.enrich_storage.EnrichStorageOutput import EnrichStorageOutput, VolumeInfo
 from asset import Asset
 from config.constants import DEFAULT_TIMEOUT, ENDPOINT_ENRICH_STORAGE, SSL_VERIFY
+from models.enrich_storage.EnrichStorageOutput import EnrichStorageOutput, VolumeInfo
+from models.enrich_storage.EnrichStorageParams import EnrichStorageParams
 from utils.url_builder import build_rr_saas_url
 
 logger = getLogger()

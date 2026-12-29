@@ -18,9 +18,9 @@ from soar_sdk.logging import getLogger
 
 from asset import Asset
 from config.constants import DEFAULT_TIMEOUT, ENDPOINT_JOB_STATUS, SSL_VERIFY
-from utils.url_builder import build_rr_saas_url
-from models.job_status.JobStatusParams import JobStatusParams
 from models.job_status.JobStatusOutput import JobStatusOutput
+from models.job_status.JobStatusParams import JobStatusParams
+from utils.url_builder import build_rr_saas_url
 
 logger = getLogger()
 

@@ -14,12 +14,12 @@
 """Job status action for NetApp RPS SOAR app."""
 
 from soar_sdk.abstract import SOARClient
-from soar_sdk.logging import getLogger
 from soar_sdk.exceptions import ActionFailure
+from soar_sdk.logging import getLogger
 
 from asset import Asset
-from models.job_status.JobStatusParams import JobStatusParams
 from models.job_status.JobStatusOutput import JobStatusOutput
+from models.job_status.JobStatusParams import JobStatusParams
 from services.auth_service_api import get_oauth_token_api
 from services.job_status_api import get_job_status_api
 

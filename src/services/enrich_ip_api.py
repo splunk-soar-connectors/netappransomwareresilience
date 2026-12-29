@@ -16,10 +16,10 @@
 import httpx
 from soar_sdk.logging import getLogger
 
-from models.enrich_ip.EnrichIpParams import EnrichIpParams
-from models.enrich_ip.EnrichIpOutput import EnrichIpOutput
 from asset import Asset
 from config.constants import DEFAULT_TIMEOUT, ENDPOINT_ENRICH_IP, SSL_VERIFY
+from models.enrich_ip.EnrichIpOutput import EnrichIpOutput
+from models.enrich_ip.EnrichIpParams import EnrichIpParams
 from utils.url_builder import build_rr_saas_url
 
 logger = getLogger()

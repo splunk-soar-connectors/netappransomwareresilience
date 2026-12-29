@@ -12,11 +12,12 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 from soar_sdk.abstract import SOARClient
-from soar_sdk.logging import getLogger
 from soar_sdk.exceptions import ActionFailure
+from soar_sdk.logging import getLogger
+
 from asset import Asset
-from models.take_snapshot.TakeSnapshotParams import TakeSnapshotParams
 from models.take_snapshot.TakeSnapshotOutput import TakeSnapshotOutput
+from models.take_snapshot.TakeSnapshotParams import TakeSnapshotParams
 from services.auth_service_api import get_oauth_token_api
 from services.take_snapshot_api import take_snapshot_api
 

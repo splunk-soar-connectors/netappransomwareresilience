@@ -14,14 +14,14 @@
 """IP enrichment actions for NetApp RPS SOAR app."""
 
 from soar_sdk.abstract import SOARClient
-from soar_sdk.logging import getLogger
 from soar_sdk.exceptions import ActionFailure
+from soar_sdk.logging import getLogger
+
 from asset import Asset
 from models.enrich_ip.EnrichIpOutput import EnrichIpOutput
 from models.enrich_ip.EnrichIpParams import EnrichIpParams
 from services.auth_service_api import get_oauth_token_api
 from services.enrich_ip_api import enrich_ip_api
-
 
 logger = getLogger()
 

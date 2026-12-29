@@ -16,10 +16,10 @@
 import httpx
 from soar_sdk.logging import getLogger
 
-from models.take_snapshot.TakeSnapshotParams import TakeSnapshotParams
-from models.take_snapshot.TakeSnapshotOutput import TakeSnapshotOutput
 from asset import Asset
 from config.constants import DEFAULT_TIMEOUT, ENDPOINT_TAKE_SNAPSHOT, SSL_VERIFY
+from models.take_snapshot.TakeSnapshotOutput import TakeSnapshotOutput
+from models.take_snapshot.TakeSnapshotParams import TakeSnapshotParams
 from utils.url_builder import build_rr_saas_url
 
 logger = getLogger()

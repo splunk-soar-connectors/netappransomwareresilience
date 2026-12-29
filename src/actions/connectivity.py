@@ -13,8 +13,8 @@
 # limitations under the License.
 """Test connectivity action for NetApp RPS SOAR app."""
 
-from soar_sdk.logging import getLogger
 from soar_sdk.exceptions import ActionFailure
+from soar_sdk.logging import getLogger
 
 from asset import Asset
 from services.auth_service_api import get_oauth_token_api

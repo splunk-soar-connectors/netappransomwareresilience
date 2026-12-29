@@ -13,7 +13,7 @@
 # limitations under the License.
 """Asset model definition for NetApp RPS SOAR app."""
 
-from soar_sdk.asset import BaseAsset, AssetField
+from soar_sdk.asset import AssetField, BaseAsset
 
 
 class Asset(BaseAsset):

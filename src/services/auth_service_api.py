@@ -13,8 +13,8 @@
 # limitations under the License.
 """Authentication service for OAuth token management."""
 
-from soar_sdk.logging import getLogger
 from soar_sdk.auth import ClientCredentialsFlow
+from soar_sdk.logging import getLogger
 
 from asset import Asset
 from config.constants import OAUTH_CONFIG

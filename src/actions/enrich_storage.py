@@ -14,12 +14,12 @@
 """Storage enrichment actions for NetApp RPS SOAR app."""
 
 from soar_sdk.abstract import SOARClient
-from soar_sdk.logging import getLogger
 from soar_sdk.exceptions import ActionFailure
+from soar_sdk.logging import getLogger
 
 from asset import Asset
-from models.enrich_storage.EnrichStorageParams import EnrichStorageParams
 from models.enrich_storage.EnrichStorageOutput import EnrichStorageOutput
+from models.enrich_storage.EnrichStorageParams import EnrichStorageParams
 from services.auth_service_api import get_oauth_token_api
 from services.enrich_storage_api import enrich_storage_api
 

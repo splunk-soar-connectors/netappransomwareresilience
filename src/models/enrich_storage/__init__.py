@@ -13,7 +13,7 @@
 # limitations under the License.
 """Enrich storage models."""
 
-from .EnrichStorageParams import EnrichStorageParams
 from .EnrichStorageOutput import EnrichStorageOutput, VolumeInfo
+from .EnrichStorageParams import EnrichStorageParams
 
 __all__ = ["EnrichStorageOutput", "EnrichStorageParams", "VolumeInfo"]
